@@ -39,9 +39,13 @@ Each question has its own HTML page and JavaScript file. The user types a value,
 
 The user types a food name, and the page shows matching meals from [TheMealDB](https://www.themealdb.com/api.php). If no meal is found, it shows a message.
 
+Live site - https://mealdp.netlify.app/
+
 ## Assignment 04: CountryScope
 
 The user searches for a country and sees its details from the [REST Countries API](https://restcountries.com/). The page also shows the current weather in the capital city using the [Open-Meteo API](https://open-meteo.com/).
+
+Live site - https://countryscopealif.netlify.app/
 
 ## Mid Project: Athletic Mania
 
@@ -52,6 +56,8 @@ Live site - https://ephemeral-gaufre-3be3b6.netlify.app/
 ## Final Project: Food Explorer
 
 A meal search website made with [TheMealDB](https://www.themealdb.com/api.php) and Bootstrap. The user types a food name and chooses how many results to see. A "Show All" button shows the rest of the results.
+
+Live site - https://foodexploreralif.netlify.app/
 
 ## Tools used
 
