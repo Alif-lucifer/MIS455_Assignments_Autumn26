@@ -47,6 +47,8 @@ The user searches for a country and sees its details from the [REST Countries AP
 
 A website for a sports shop with 3 pages: Home, Products and Contact. Users can add sports items such as footballs, cricket bats and team jerseys to a shopping cart, see the total price and clear the cart.
 
+Live site - https://ephemeral-gaufre-3be3b6.netlify.app/
+
 ## Final Project: Food Explorer
 
 A meal search website made with [TheMealDB](https://www.themealdb.com/api.php) and Bootstrap. The user types a food name and chooses how many results to see. A "Show All" button shows the rest of the results.
