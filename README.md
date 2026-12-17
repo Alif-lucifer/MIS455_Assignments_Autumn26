@@ -57,7 +57,7 @@ Live site - https://ephemeral-gaufre-3be3b6.netlify.app/
 
 A meal search website made with [TheMealDB](https://www.themealdb.com/api.php) and Bootstrap. The user types a food name and chooses how many results to see. A "Show All" button shows the rest of the results.
 
-Live site - https://foodexploreralif.netlify.app/
+**Live site:** [food-explorer-mocha.vercel.app](https://food-explorer-mocha.vercel.app/)
 
 ## Tools used
 
