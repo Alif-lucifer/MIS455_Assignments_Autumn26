@@ -45,7 +45,7 @@ Live site - https://mealdp.netlify.app/
 
 The user searches for a country and sees its details from the [REST Countries API](https://restcountries.com/). The page also shows the current weather in the capital city using the [Open-Meteo API](https://open-meteo.com/).
 
-Live site - https://countryscopealif.netlify.app/
+**Live site:** [countryscope-five.vercel.app](https://countryscope-five.vercel.app/)
 
 ## Mid Project: Athletic Mania
 
